@@ -100,6 +100,7 @@ private:
   String getOperationName() const;
   
   // REMOVE
+  //Protection
   bool isProtectedPath(const String &path);
   static constexpr uint8_t MAX_REMOVE_DEPTH = 8;
 
