@@ -1,0 +1,22 @@
+# Arduino build artifacts
+*.elf
+*.hex
+*.bin
+*.o
+*.a
+
+# Build directories
+build/
+dist/
+.cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~
