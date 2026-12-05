@@ -270,7 +270,7 @@ bool FileManager::move(const String &oldPath, const String &newPath) {
 // --------------------------------------------------
 // REMOVE
 // --------------------------------------------------
-
+//Protection
 bool FileManager::isProtectedPath(const String &path) {
   return path == PROTECTED_PATH || path.startsWith(String(PROTECTED_PATH) + "/");
 }
