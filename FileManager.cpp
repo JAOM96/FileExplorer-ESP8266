@@ -220,9 +220,9 @@ bool FileManager::rename(const String &oldPath, const String &newPath) {
 bool FileManager::move(const String &oldPath, const String &newPath) {
 
 
-  // if (isProtectedPath(oldPath) || isProtectedPath(newPath)) {
-  //   return false;
-  // }
+  if (isProtectedPath(oldPath) || isProtectedPath(newPath)) {
+    return false;
+  }
 
   if (!startOperation(Operation::MOVE))
     return false;
@@ -278,10 +278,10 @@ bool FileManager::isProtectedPath(const String &path) {
 
 bool FileManager::startRemove(const String &path) {
 
-  // if (isProtectedPath(path)) {
-  //   finishOperation(false, "Protected path");
-  //   return false;
-  // }
+  if (isProtectedPath(path)) {
+    finishOperation(false, "Protected path");
+    return false;
+  }
 
   if (!startOperation(Operation::REMOVE))
     return false;
